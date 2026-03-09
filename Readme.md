@@ -1,4 +1,4 @@
-# NeoBank - Decentralized Banking System
+# NeoBank - Decentralized Banking System 
 
 ## Project Title
 NeoBank - A Decentralized Banking System
